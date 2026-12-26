@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIND TWIST 🧠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bg" aria-hidden="true"></div>
+
+  <main id="home" class="screen">
+    <div class="brain" aria-hidden="true">🧠</div>
+    <h1>MIND TWIST</h1>
+    <p>Challenge Your Brain. Beat Every Level.</p>
+    <p class="stats">Best Score: <b id="homeBest">0</b> | Total Levels: 20 | Completed: <b id="homeDone">0</b></p>
+    <label>Start level <select id="levelSelect"></select></label>
+    <button class="btn main" data-action="play">Play Now</button>
+    <button class="btn" data-action="how">How to Play</button>
+    <button class="btn" data-action="sound"></button>
+  </main>
+
+  <main id="game" class="screen" hidden>
+    <header>
+      <strong>MIND TWIST</strong>
+      <span>Level <b id="level">1</b></span>
+      <span>Score <b id="score">0</b></span>
+      <span>Best <b id="best">0</b></span>
+      <span id="lives" aria-label="Lives"></span>
+      <button class="btn small" data-action="sound"></button>
+      <button class="btn small" data-action="pause">Pause</button>
+    </header>
+    <h2>Which one is different?</h2>
+    <p>⏱ <b id="time"></b>s</p>
+    <div class="track"><div id="bar"></div></div>
+    <div id="grid"></div>
+    <p id="hint"></p>
+    <p class="stats">Round <b id="round">1</b>/3 | Correct: <b id="correct">0</b> | Levels done: <b id="done">0</b></p>
+  </main>
+
+  <div id="overlay" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+      <div id="modalButtons"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
